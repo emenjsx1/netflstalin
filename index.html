@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en-US"><head>
+    <!-- UTMify -->
+	<script src="js/latest.js" data-utmify-prevent-xcod-sck="" data-utmify-prevent-subids="" async="" defer=""></script>
+	
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '10059558577435746');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=10059558577435746&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<title>Starlink Direct to Cell</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="css/all.min.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+	<div class="top-bar">
+		<div class="brand-container">
+			<img src="images/starlink.png" alt="Logo Starlink" class="starlink-logo" style="height:18px;">
+		</div>
+		<div class="score-display">
+			<span>SCORE:</span>
+			<span id="score" class="font-bold">0</span>
+		</div>
+	</div>
+
+	<div class="progress-container">
+		<div class="progress-track">
+			<div class="progress-bar" id="progressBar"></div>
+			<!-- Removed progress step divs -->
+		</div>
+	</div>
+
+	<div class="container" id="quizContainer">
+		<!-- Initial welcome screen -->
+		<div class="welcome-container">
+			<img src="images/image_banner.webp" alt="The future of connectivity has arrived for YOU" class="mb-4 mx-auto block" style="max-width:450px; width: 100%;">
+			<p class="welcome-subtitle">
+				Answer our brief survey and have the opportunity to participate in the revolution with satellite
+				internet!
+			</p>
+
+			<div class="welcome-features">
+				<div class="welcome-feature">
+					<i class="fas fa-bolt"></i>
+					<span>Unlimited Internet via Satellite</span>
+				</div>
+
+				<div class="welcome-feature">
+					<i class="fas fa-message"></i>
+					<span>Unlimited Calls and SMS</span>
+				</div>
+
+				<div class="welcome-feature">
+					<i class="fas fa-clock"></i>
+					<span>Only 2 minutes of your time</span>
+				</div>
+
+				<div class="welcome-feature">
+					<i class="fas fa-lock"></i>
+					<span>No Commitment - no personal information required</span>
+				</div>
+			</div>
+
+			<button class="btn-start" onclick="startQuiz()">
+				<i class="fas fa-play" style="margin-right: 8px;"></i> START
+			</button>
+
+			<p class="welcome-note">
+				* Offer valid only for the first 50 participants. Your discount will be guaranteed at the end of the
+				survey.
+			</p>
+		</div>
+	</div>
+
+	<div class="popup" id="popup">
+		<div class="close-btn" onclick="closePopup()">
+			<i class="fas fa-times"></i>
+		</div>
+		<div id="popupContent"></div>
+	</div>
+
+	<!-- Popup de advertencia -->
+	<div class="popup-warning" id="popupWarning">
+		<div class="popup-warning-icon">
+			<i class="fas fa-exclamation-triangle"></i>
+		</div>
+		<div class="popup-content">
+			<h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; font-weight: 600;">ATTENTION</h3>
+			<p style="margin-bottom: 1rem;">Pending orders DO NOT RESERVE the chip. If you place an order and do not
+				make the payment, your order will be cancelled and made available to another customer.</p>
+			<p style="font-weight: 700; font-size: 15px;">Are you sure you want to continue with the subscription?</p>
+			<button onclick="advanceToResult()" class="popup-warning-btn">
+				<i class="fas fa-check-circle" style="margin-right: 8px;"></i> YES, I WANT TO CONTINUE!
+			</button>
+		</div>
+	</div>
+
+	<!-- Notificación estilo iPhone -->
+	<div class="notification" id="notification">
+		<div class="notification-icon">
+			<i class="fas fa-bolt"></i>
+		</div>
+		<div class="notification-content">
+			<div class="notification-title">You're in the queue!</div>
+			<div class="notification-text" id="notificationText">2 people just bought the Starlink Chip!</div>
+		</div>
+		<div class="notification-close" onclick="closeNotification()">
+			<i class="fas fa-times"></i>
+		</div>
+	</div>
+
+	<script src="js/script.js"></script>
+
+
+</body></html>
